@@ -1,0 +1,11 @@
+{
+    "instrument_mode": 0,
+    "lowest_pitch_name": 3,
+    "auto_transpose": 1,
+    "below_limit": 2,
+    "above_limit": 2,
+    "black_key_1": 1,
+    "black_key_2": 1,
+    "black_key_3": 1,
+    "midi_directory": "midi"
+}
