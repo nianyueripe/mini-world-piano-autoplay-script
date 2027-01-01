@@ -2,7 +2,7 @@
 
 读取midi并自动演奏迷你世界钢琴。  
 可以自定义配置文件自动调整音符来适配迷你世界钢琴。  
-项目源自https://github.com/luern0313/WindSong-Lyre-Genshin-Impac
+项目源自https://github.com/luern0313/WindSong-Lyre-Genshin-Impact
 
 ## 如何使用
 
