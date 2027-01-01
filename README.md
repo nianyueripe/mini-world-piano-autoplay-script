@@ -8,7 +8,7 @@
 
 1. 在[Release](https://github.com/nianyueripe/mini-world-piano-autoplay-script/release)页面中下载打包好的程序和midi压缩包并解压。
 2. 双击运行“疯物之诗琴.exe”。
-3. 在原神中打开风物之诗琴，软件内输入要弹奏乐曲前的序号，回车后切换到迷你世界游戏窗口即可。
+3. 在迷你世界中打开钢琴，软件内输入要弹奏乐曲前的序号，回车后切换到迷你世界游戏窗口即可。
 
 ## 关于配置文件
 
